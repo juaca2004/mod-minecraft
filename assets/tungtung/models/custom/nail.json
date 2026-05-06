@@ -1,0 +1,100 @@
+{
+  "elements": [
+    {
+      "name": "Nail",
+      "from": [8, 6, 8],
+      "to": [9, 6.3, 9],
+      "rotation": { "angle": 0, "axis": "y", "origin": [8.45, 4.15, 8.5] },
+      "faces": {
+        "north": { "uv": [8, 0, 10, 1], "texture": "#0" },
+        "east": { "uv": [2, 8, 4, 9], "texture": "#0" },
+        "south": { "uv": [8, 2, 10, 3], "texture": "#0" },
+        "west": { "uv": [4, 8, 6, 9], "texture": "#0" },
+        "up": { "uv": [2, 2, 0, 0], "texture": "#0" },
+        "down": { "uv": [2, 2, 0, 4], "texture": "#0" }
+      }
+    },
+    {
+      "name": "Nail",
+      "from": [8.3, 4, 8.3],
+      "to": [8.7, 6, 8.7],
+      "rotation": { "angle": 0, "axis": "y", "origin": [8.45, 4.15, 8.5] },
+      "faces": {
+        "north": { "uv": [2, 0, 3, 4], "texture": "#0" },
+        "east": { "uv": [0, 4, 1, 8], "texture": "#0" },
+        "south": { "uv": [4, 0, 5, 4], "texture": "#0" },
+        "west": { "uv": [2, 4, 3, 8], "texture": "#0" },
+        "up": { "uv": [9, 5, 8, 4], "texture": "#0" },
+        "down": { "uv": [7, 8, 6, 9], "texture": "#0" }
+      }
+    },
+    {
+      "name": "Nail",
+      "from": [8.27009, 2.03502, 8.299],
+      "to": [8.67209, 4.03702, 8.701],
+      "rotation": { "angle": 22.5, "axis": "z", "origin": [8.45, 4.15, 8.5] },
+      "faces": {
+        "north": { "uv": [4, 4, 5, 8], "texture": "#0" },
+        "east": { "uv": [6, 0, 7, 4], "texture": "#0" },
+        "south": { "uv": [6, 4, 7, 8], "texture": "#0" },
+        "west": { "uv": [0, 8, 1, 12], "texture": "#0" },
+        "up": { "uv": [9, 7, 8, 6], "texture": "#0" },
+        "down": { "uv": [9, 8, 8, 9], "texture": "#0" }
+      }
+    },
+    {
+      "name": "Nail",
+      "from": [9.81844, 2.52883, 8.3],
+      "to": [10.10114, 2.81153, 8.7],
+      "rotation": { "angle": -22.5, "axis": "z", "origin": [8.45, 4.15, 8.5] },
+      "faces": {
+        "north": { "uv": [10, 0, 11, 1], "texture": "#0" },
+        "east": { "uv": [2, 10, 3, 11], "texture": "#0" },
+        "south": { "uv": [10, 2, 11, 3], "texture": "#0" },
+        "west": { "uv": [4, 10, 5, 11], "texture": "#0" },
+        "up": { "uv": [11, 5, 10, 4], "texture": "#0" },
+        "down": { "uv": [7, 10, 6, 11], "texture": "#0" }
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "translation": [-1, 5.75, 0]
+    },
+    "thirdperson_lefthand": {
+      "translation": [1, 5.75, 0]
+    },
+    "firstperson_righthand": {
+      "translation": [2.75, 5.5, 0]
+    },
+    "firstperson_lefthand": {
+      "translation": [4.25, 5.75, 0]
+    },
+    "ground": {
+      "rotation": [22.5, 22.5, 67.5],
+      "translation": [-6.25, 1.25, 2],
+      "scale": [1.5, 1.5, 1.5]
+    },
+    "gui": {
+      "rotation": [0, 0, -45],
+      "translation": [5.5, 9.75, 0],
+      "scale": [3, 3, 3]
+    },
+    "head": {
+      "translation": [0, 10.75, 0]
+    },
+    "fixed": {
+      "rotation": [0, 0, 45],
+      "translation": [-8.75, 7.5, -2],
+      "scale": [3, 3, 3]
+    }
+  },
+  "groups": [
+    {
+      "name": "Nail",
+      "origin": [8, 7, 8],
+      "color": 0,
+      "children": [0, 1, 2, 3]
+    }
+  ]
+}

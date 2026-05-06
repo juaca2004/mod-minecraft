@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["  L", " L ", "S  "],
+  "key": {
+    "L": { "tag": "minecraft:logs" },
+    "S": { "item": "minecraft:stick" }
+  },
+  "result": {
+    "item": "tungtung:baseball_bat",
+    "count": 1
+  }
+}

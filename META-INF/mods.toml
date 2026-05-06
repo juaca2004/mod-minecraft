@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[43,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="tungtung"
+version="0.1.2+1.19.2"
+displayName="Tung Tung Dweller"
+displayURL="https://www.wipodev.com"
+logoFile="logo.jpeg"
+authors="WipoDev"
+description='''Tung Tung Dweller is a Minecraft mod that adds new features and content to the game.
+A mysterious entity that appears at night... and never truly leaves.'''
+
+[[dependencies.tungtung]]
+modId="forge"
+mandatory=true
+versionRange="[43,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.tungtung]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.19.2,1.20)"
+ordering="NONE"
+side="BOTH"

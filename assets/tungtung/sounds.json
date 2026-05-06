@@ -1,0 +1,30 @@
+{
+  "tungtung": {
+    "sounds": ["tungtung:tungtung"]
+  },
+  "glitch_blink": {
+    "sounds": ["tungtung:glitch_blink"]
+  },
+  "ambient": {
+    "sounds": [
+      "tungtung:ambient1",
+      "tungtung:ambient2",
+      "tungtung:ambient3",
+      "tungtung:ambient4",
+      "tungtung:ambient5",
+      "tungtung:ambient6"
+    ]
+  },
+  "laughter": {
+    "sounds": ["tungtung:laughter"]
+  },
+  "tungtung_dweller": {
+    "sounds": ["tungtung:tungtung_dweller"]
+  },
+  "persecution": {
+    "sounds": ["tungtung:persecution"]
+  },
+  "dead": {
+    "sounds": ["tungtung:dead"]
+  }
+}

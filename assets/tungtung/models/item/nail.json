@@ -1,0 +1,7 @@
+{
+  "parent": "tungtung:custom/nail",
+  "textures": {
+    "particle": "tungtung:items/nail",
+    "0": "tungtung:items/nail"
+  }
+}
